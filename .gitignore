@@ -1,0 +1,31 @@
+# Documents
+*.pdf
+
+# Video formats
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# Audio formats
+*.mp3
+*.wav
+*.flac
+
+# Archives and Disk Images
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.iso
+*.dmg
+
+# Heavy Design/Virtual Files
+*.psd
+*.ai
+*.ova
+*.vmdk
+
+
+*.obsidian
+*.trash
